@@ -5,7 +5,7 @@ Please report bugs and feature requests to the [Github Issues Page](https://gith
 
 QGIS 2.x
 --------
-This plugin should work in all QGIS 2.x versions. If not, please report an [issue](https://github.com/mstuyts/Plugin-Load-Times/issues/new).
+This plugin should work in all QGIS 2.x versions. If not, please report an [issue](https://github.com/mstuyts/Plugin-Load-Times/issues).
 
 QGIS 3.x
 --------
