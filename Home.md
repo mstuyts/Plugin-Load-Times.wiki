@@ -9,4 +9,4 @@ This plugin should work in all QGIS 2.x versions. If not, please report an [issu
 
 QGIS 3.x
 --------
-Plugin Load Times has to be tested and prepared for QGIS 3.x.
+A separate version of this plugin was made for QGIS 3.x. It was tested with QGIS 2.99. If it doesn't work, please report an [issue](https://github.com/mstuyts/Plugin-Load-Times/issues).
