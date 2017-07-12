@@ -5,7 +5,7 @@ Please report bugs and feature requests to the [Github Issues Page](https://gith
 
 QGIS 2.x
 --------
-This plugin should work in all QGIS versions since 2.14. If not, please report an [issue](https://github.com/mstuyts/Plugin-Load-Times/issues). At this moment version 2.0 is ready for testing in both QGIS 2.x and 3.x. When the QGIS LTR is in the 3.x range, this plugin will no longer support QGIS 2.x.
+This plugin should work in all QGIS versions since 2.14. If not, please report an [issue](https://github.com/mstuyts/Plugin-Load-Times/issues). At this moment version 2.0 is ready for testing in both QGIS 2.x and 3.x. When QGIS LTR is in the 3.x range, this plugin will no longer support QGIS 2.x.
 
 QGIS 3.x
 --------
